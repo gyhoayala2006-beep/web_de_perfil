@@ -1,0 +1,14 @@
+:root {
+    --bg-dark: #0d0b14;       /* Fondo oscuro absoluto nocturno */
+    --bg-card: #181424;       /* Fondo gris-morado para las tarjetas */
+    --purple-neon: #9d4edd;   /* Color de acento morado neón brillante */
+    --purple-glow: #7b2cbf;   /* Sombra degradada morada intermedia */
+    --text-main: #e0aaff;     /* Lavanda pastel claro para textos legibles */
+    --text-muted: #9a8c98;    /* Gris secundario para descripciones */
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: #ffffff;
+    min-height: 100vh;
+}
